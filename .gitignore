@@ -1,0 +1,6 @@
+# Local only
+*.pdf
+*.docx
+*.xlsx
+.env
+*_credentials*
